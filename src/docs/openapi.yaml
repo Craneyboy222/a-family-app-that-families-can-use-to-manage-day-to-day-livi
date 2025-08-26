@@ -1,0 +1,123 @@
+openapi: 3.0.0
+info:
+  title: Family App API
+  description: API documentation for the Family App
+  version: '1.0'
+paths:
+  /api/family:
+    get:
+      summary: Retrieve family details
+      responses:
+        '200':
+          description: Successful response
+    post:
+      summary: Create a new family
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+      responses:
+        '201':
+          description: Created
+  /api/family/{id}:
+    put:
+      summary: Update family details
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+      responses:
+        '200':
+          description: Successful update
+    delete:
+      summary: Delete a family
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '204':
+          description: Successful deletion
+  /api/events:
+    get:
+      summary: Retrieve events for a family
+      responses:
+        '200':
+          description: Successful response
+    post:
+      summary: Create a new event
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title:
+                  type: string
+                description:
+                  type: string
+                start_time:
+                  type: string
+                  format: date-time
+                end_time:
+                  type: string
+                  format: date-time
+      responses:
+        '201':
+          description: Created
+  /api/events/{id}:
+    put:
+      summary: Update an event
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title:
+                  type: string
+                description:
+                  type: string
+                start_time:
+                  type: string
+                  format: date-time
+                end_time:
+                  type: string
+                  format: date-time
+      responses:
+        '200':
+          description: Successful update
+    delete:
+      summary: Delete an event
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '204':
+          description: Successful deletion
+# Additional paths omitted for brevity...

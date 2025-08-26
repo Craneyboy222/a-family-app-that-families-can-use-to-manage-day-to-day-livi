@@ -1,0 +1,28 @@
+/* Utility styles */
+.hidden {
+  @apply hidden;
+}
+
+.visible {
+  @apply block;
+}
+
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+.text-center {
+  @apply text-center;
+}
+
+.margin-auto {
+  @apply mx-auto;
+}
+
+.padding-standard {
+  @apply p-4;
+}
+
+.border-rounded {
+  @apply rounded-lg;
+}

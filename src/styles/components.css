@@ -1,0 +1,28 @@
+/* Component styles */
+.header {
+  @apply flex items-center justify-between p-4 bg-white shadow-md;
+}
+
+.footer {
+  @apply p-4 bg-gray-800 text-white text-center;
+}
+
+.navbar {
+  @apply flex space-x-4;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md p-6;
+}
+
+.modal {
+  @apply fixed inset-0 bg-gray-800 bg-opacity-75 flex items-center justify-center;
+}
+
+.modal-content {
+  @apply bg-white rounded-lg p-8 shadow-lg;
+}
+
+.alert {
+  @apply bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative;
+}

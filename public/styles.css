@@ -1,0 +1,7 @@
+/* Stylesheet */
+body { margin: 0; font-family: Arial, sans-serif; background-color: #f4f4f9; color: #333; }
+header { background-color: #6200ea; color: #fff; padding: 10px 0; text-align: center; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+.button { background-color: #6200ea; color: white; border: none; padding: 10px 20px; text-align: center; font-size: 16px; cursor: pointer; }
+.button:hover { background-color: #3700b3; }
+footer { background-color: #333; color: #fff; text-align: center; padding: 10px 0; position: fixed; width: 100%; bottom: 0; }
